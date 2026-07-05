@@ -1,6 +1,9 @@
 import Buyable from "./Buyable";
 
 export default class Movie implements Buyable {
+    readonly countable: boolean = false;
+    readonly quantity: number = 1;
+
     constructor(
         readonly id: number,
         readonly name: string,
@@ -11,5 +14,5 @@ export default class Movie implements Buyable {
         readonly genre: string[],
         readonly price: number,
         readonly time: number,
-    ) {}
+    ) { }
 }
